@@ -196,6 +196,8 @@ footer .socialmedia img {
 /* HEADER */
 
 header {
+    width: 100%;
+    max-width: 100%;
     display: grid;
     grid-template-columns: 1fr 2fr;
     align-items: center;
@@ -249,4 +251,354 @@ header nav a:hover {
 .contact-container h2 {
     grid-column: 1 / -1;
     text-align: center;
+}
+
+/* ==============================
+   HOME PAGE STYLES
+================================ */
+
+/* Hero section */
+
+.hero {
+    position: relative;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.hero > img {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    position: absolute;
+    top: 8%;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: rgba(2, 48, 71, 0.8);
+    font-size: 2.3rem;
+}
+
+.hero article {
+    position: absolute;
+    bottom: 30px;
+    left: 5%;
+    width: 40%;
+    padding: 20px;
+    color: white;
+    background-color: rgba(2, 48, 71, 0.9);
+    border-radius: 10px;
+}
+
+.hero article h2 {
+    color: #fb8500;
+}
+
+.hero article img {
+    width: 100px;
+    float: right;
+}
+
+/* Home call to action */
+
+.home-cta,
+.final-cta {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e8f4f8;
+    margin: 30px 0;
+}
+
+.home-cta h2,
+.final-cta h2 {
+    color: #023047;
+}
+
+/* CTA button */
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 28px;
+    margin-top: 15px;
+    background-color: #fb8500;
+    color: #023047;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.cta-button:hover {
+    background-color: #023047;
+    color: white;
+}
+
+/* Newsletter */
+
+.newsletter {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #023047;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: #fb8500;
+}
+
+.newsletter form {
+    display: grid;
+    gap: 15px;
+    text-align: left;
+}
+
+.form-item {
+    display: grid;
+    gap: 7px;
+}
+
+.form-item input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.newsletter button {
+    padding: 13px;
+    background-color: #fb8500;
+    color: #023047;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: white;
+}
+
+/* Adventure grid */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px 15px;
+}
+
+.home-grid > h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #023047;
+    margin-bottom: 15px;
+}
+
+.home-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.home-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #023047;
+}
+
+/* Final call to action */
+
+.final-cta {
+    background-color: #219ebc;
+    color: white;
+}
+
+.final-cta h2 {
+    color: white;
+}
+
+/* Footer social links */
+
+footer .sociallinks {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+footer .sociallinks img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Responsive layout */
+
+@media screen and (max-width: 650px) {
+
+    .hero > img {
+        height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero article {
+        width: 85%;
+        left: 5%;
+        bottom: 15px;
+        padding: 12px;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter {
+        margin: 20px 10px;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* Homepage visual improvements */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Header */
+
+header {
+    background-color: #023047;
+    padding: 15px 5%;
+    width: 100%;
+    border: none;
+}
+
+header nav a {
+    color: #023047;
+}
+
+/* Hero */
+
+.hero {
+    width: 100%;
+    margin: 0 auto 30px;
+}
+
+.hero > img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    line-height: 1.4;
+    margin: 0;
+    padding: 18px;
+}
+
+.hero article {
+    max-width: 570px;
+    line-height: 1.6;
+}
+
+/* Homepage sections */
+
+.home-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.newsletter {
+    max-width: 650px;
+}
+
+.newsletter button {
+    transition: 0.3s ease;
+}
+
+.newsletter button:hover {
+    background-color: #219ebc;
+    color: white;
+}
+
+/* Improve adventure cards */
+
+.home-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.home-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    flex: 1;
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    color: #023047;
+}
+
+/* Final header color correction */
+
+header {
+    background: #023047 !important;
+    border: none;
+    width: 100%;
+    padding: 15px 5%;
+}
+
+header nav a {
+    background-color: white;
+    color: #023047;
+}
+
+header nav a:hover {
+    background-color: #fb8500;
+    color: white;
+}
+
+header > img {
+    width: 120px;
+    height: 100px;
+    object-fit: contain;
 }
